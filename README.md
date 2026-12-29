@@ -11,8 +11,6 @@ cd Karta-landing
 
 ## Uso
 Puedes editar el HTML y CSS para personalizar la Web a tu gusto.
-Si no sabes hacerlo, puedes concatrame a abelpascual@proton.me
-y te ayudo a hacerlo.
 
 ## Licencia
 
